@@ -1,0 +1,44 @@
+### PlatformIO ###
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+compile_commands.json
+
+### Arduino IDE / Compiler Outputs ###
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.a
+
+### Local Credentials & Secrets ###
+.env
+.env.*
+!.env.example
+**/Secrets.h
+**/Config.local.h
+
+### Internal Agent Prompts ###
+AGENTS.md
+AGENTS_*.md
+
+### IDEs & Editors ###
+.vscode/
+.idea/
+.cache/
+.clangd/
+*.iml
+*.swp
+*.swo
+*~
+
+### Operating System ###
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
